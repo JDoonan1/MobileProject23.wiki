@@ -24,7 +24,8 @@ Page consists of:
 *  A GPS button that gives the user their current Geolocation.
 *  Finally a link that will bring the user to link via the internet containing live gigs in Galway.
 
-Irish Movies -
+Irish Movies 
+
 <img width="159" alt="image" src="https://github.com/JDoonan1/MobileProject23/assets/124049432/8e850653-3789-4e1c-abd0-5256e7fd82c6">
 
 Page consists of:
