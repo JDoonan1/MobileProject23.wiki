@@ -21,8 +21,8 @@ Live Music Events
 
 Page consists of:
 *  A back button to return the user to the home page.
-*  A GPS button that gives the user their current Geolocation.
-*  Finally a link that will bring the user to link via the internet containing live gigs in Galway.
+*  A GPS button that gives the user their current geolocation.
+*  Finally a link that will bring the user to a website containing information on live gigs in Galway.
 
 Irish Movies 
 
@@ -38,7 +38,7 @@ Current Weather
 
 Page consists of:
 *  A back button to return the user to the home page
-*   This page is useful for any tourist in Ireland, the weather is always unpredictable so this gives the user the current weather in Galway. 
+*  This page is useful for any tourist in Ireland, the weather is always unpredictable so this gives the user the current weather in Galway. 
 
 Food Venues 
 
