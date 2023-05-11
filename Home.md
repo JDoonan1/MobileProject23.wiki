@@ -15,7 +15,7 @@ This page gives you 4 options to choose from.
 4) Food Venues
 
 
-Live Music Events
+Live Music Events - 
 <img width="158" alt="image" src="https://github.com/JDoonan1/MobileProject23/assets/124049432/a88ce292-9a59-4f03-80c7-c074808a5ba7">
 
 Page consists of:
@@ -23,21 +23,21 @@ Page consists of:
 *  A GPS button that gives the user their current Geolocation.
 *  Finally a link that will bring the user to link via the internet containing live gigs in Galway.
 
-Irish Movies
+Irish Movies -
 <img width="159" alt="image" src="https://github.com/JDoonan1/MobileProject23/assets/124049432/8e850653-3789-4e1c-abd0-5256e7fd82c6">
 
 Page consists of:
 *  A back button to return the user to the home page
 *  A resourceful page of movies with the word "Ireland" in the title. This is using an API from https://www.omdbapi.com/
 
-Current Weather
+Current Weather -
 <img width="161" alt="image" src="https://github.com/JDoonan1/MobileProject23/assets/124049432/9fbd03db-eeea-430f-ab83-4450e4be9895">
 
 Page consists of:
 *  A back button to return the user to the home page
 *   This page is useful for any tourist in Ireland, the weather is always unpredictable so this gives the user the current weather in Galway. 
 
-Food Venues
+Food Venues -
 <img width="160" alt="image" src="https://github.com/JDoonan1/MobileProject23/assets/124049432/8835b397-ea2b-4f56-b23b-fff7dc84f329">
 
 Page consists of:
