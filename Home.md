@@ -14,6 +14,7 @@ This page gives you 4 options to choose from.
 3) Current Weather
 4) Food Venues
 
+
 1) Live Music Events
 <img width="158" alt="image" src="https://github.com/JDoonan1/MobileProject23/assets/124049432/a88ce292-9a59-4f03-80c7-c074808a5ba7">
 
